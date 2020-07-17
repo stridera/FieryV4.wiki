@@ -1,0 +1,3 @@
+- Plans
+- Ideas
+- Documentation
