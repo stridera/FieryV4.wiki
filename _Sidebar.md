@@ -1,3 +1,3 @@
 - Plans
-- Ideas
+- [Ideas](Ideas)
 - Documentation
